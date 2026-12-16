@@ -1,0 +1,10 @@
+{
+  "name": "tic-tac-toe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A modern, dependency-free tic-tac-toe game with a minimax opponent.",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  }
+}
